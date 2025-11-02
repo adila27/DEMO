@@ -1,6 +1,7 @@
 <?php
 function greetUser($name){
     echo "Myself $name<br>";
+    echo "hello";
     
 }
 
